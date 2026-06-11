@@ -1,0 +1,94 @@
+// Material Design 3 Theme - Main Entry Point
+
+@import './theme/colors';
+@import './theme/typography';
+@import './theme/elevation';
+@import './theme/spacing';
+
+// Global Resets & Base Styles
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--md-sys-typescale-body-large-font);
+  font-size: var(--md-sys-typescale-body-large-size);
+  line-height: var(--md-sys-typescale-body-large-line-height);
+  font-weight: var(--md-sys-typescale-body-large-weight);
+  letter-spacing: var(--md-sys-typescale-body-large-tracking);
+  color: var(--md-sys-color-on-background);
+  background-color: var(--md-sys-color-background);
+}
+
+// Headings
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+  font-weight: 400;
+}
+
+h1 {
+  @extend .md-typescale-headline-large;
+  color: var(--md-sys-color-on-background);
+}
+
+h2 {
+  @extend .md-typescale-headline-medium;
+  color: var(--md-sys-color-on-background);
+}
+
+h3 {
+  @extend .md-typescale-headline-small;
+  color: var(--md-sys-color-on-background);
+}
+
+h4 {
+  @extend .md-typescale-title-large;
+  color: var(--md-sys-color-on-surface-variant);
+}
+
+// Links
+a {
+  color: var(--md-sys-color-primary);
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+// Form Elements Reset
+button, input, select, textarea {
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+
+  &:disabled {
+    cursor: not-allowed;
+    opacity: 0.38;
+  }
+}
+
+input, select, textarea {
+  &:focus {
+    outline: none;
+  }
+}
+
+// Tables
+table {
+  border-collapse: collapse;
+  width: 100%;
+}

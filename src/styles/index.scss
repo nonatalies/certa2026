@@ -1,0 +1,24 @@
+// Main Styles Entry Point - Material Design 3 Theme
+
+// 1. Theme Foundation
+@import './theme.scss';
+
+// 2. Component Styles
+@import './components/buttons';
+@import './components/inputs';
+@import './components/tables';
+@import './components/cards';
+@import './components/dialogs';
+@import './components/tabs';
+
+// 3. Layout
+@import './layout.scss';
+
+// 4. Feature Styles
+@import './features/upload';
+@import './features/analysis';
+@import './features/forecast';
+@import './features/events';
+
+// 5. Utilities
+@import './utilities.scss';

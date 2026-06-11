@@ -1,0 +1,85 @@
+// Events Manager styles
+.event-form {
+  &__field {
+    margin-bottom: var(--md-sys-spacing-3);
+
+    label {
+      display: block;
+      margin-bottom: var(--md-sys-spacing-2);
+      color: var(--md-sys-color-on-surface-variant);
+    }
+  }
+
+  &__row {
+    display: flex;
+    gap: var(--md-sys-spacing-3);
+    align-items: flex-end;
+
+    .event-form__field {
+      flex: 1;
+      min-width: 0;
+      margin-bottom: var(--md-sys-spacing-3);
+
+      &:has(input[type="text"]),
+      &:has(input:not([type])) {
+        flex: 2;
+      }
+
+      &:has(select) {
+        flex: 0.8;
+      }
+    }
+
+    select.md-select,
+    input.md-text-field__input{
+      width: 100%;
+    }
+  }
+}
+
+.event-divider {
+  height: 1px;
+  background-color: var(--md-sys-color-outline-variant);
+  margin: var(--md-sys-spacing-4) 0;
+}
+
+.event-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--md-sys-spacing-3);
+  margin-top: var(--md-sys-spacing-3);
+}
+
+.event-item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--md-sys-spacing-3);
+  padding: var(--md-sys-spacing-3);
+  background-color: var(--md-sys-color-surface-container-low);
+  border-radius: var(--md-sys-shape-corner-medium);
+
+  &__main {
+    display: flex;
+    align-items: center;
+    gap: var(--md-sys-spacing-2);
+    flex: 1;
+
+    b {
+      color: var(--md-sys-color-on-surface);
+    }
+  }
+
+  .md-chip {
+    padding: 4px 12px;
+    background-color: var(--md-sys-color-secondary-container);
+    color: var(--md-sys-color-on-secondary-container);
+    border-radius: var(--md-sys-shape-corner-small);
+    font-size: 12px;
+    font-weight: 500;
+  }
+
+  button {
+    margin-left: auto;
+  }
+}

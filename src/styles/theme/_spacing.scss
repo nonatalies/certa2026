@@ -1,0 +1,44 @@
+// Material Design 3 Spacing System
+// Based on 4px grid
+
+:root {
+  --md-sys-spacing-0: 0;
+  --md-sys-spacing-1: 4px;
+  --md-sys-spacing-2: 8px;
+  --md-sys-spacing-3: 12px;
+  --md-sys-spacing-4: 16px;
+  --md-sys-spacing-5: 20px;
+  --md-sys-spacing-6: 24px;
+  --md-sys-spacing-7: 28px;
+  --md-sys-spacing-8: 32px;
+  --md-sys-spacing-10: 40px;
+  --md-sys-spacing-12: 48px;
+  --md-sys-spacing-16: 64px;
+  --md-sys-spacing-20: 80px;
+  --md-sys-spacing-24: 96px;
+
+  // Common padding values
+  --md-sys-padding-xs: var(--md-sys-spacing-1);
+  --md-sys-padding-sm: var(--md-sys-spacing-2);
+  --md-sys-padding-md: var(--md-sys-spacing-4);
+  --md-sys-padding-lg: var(--md-sys-spacing-6);
+  --md-sys-padding-xl: var(--md-sys-spacing-8);
+
+  // Common gap values
+  --md-sys-gap-xs: var(--md-sys-spacing-1);
+  --md-sys-gap-sm: var(--md-sys-spacing-2);
+  --md-sys-gap-md: var(--md-sys-spacing-3);
+  --md-sys-gap-lg: var(--md-sys-spacing-4);
+  --md-sys-gap-xl: var(--md-sys-spacing-6);
+}
+
+// Border Radius
+:root {
+  --md-sys-shape-corner-none: 0;
+  --md-sys-shape-corner-extra-small: 4px;
+  --md-sys-shape-corner-small: 8px;
+  --md-sys-shape-corner-medium: 12px;
+  --md-sys-shape-corner-large: 16px;
+  --md-sys-shape-corner-extra-large: 28px;
+  --md-sys-shape-corner-full: 9999px;
+}

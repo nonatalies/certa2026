@@ -1,0 +1,80 @@
+// Material Design 3 Table Component
+
+.md-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: transparent;
+  border-radius: var(--md-sys-shape-corner-medium);
+  overflow: hidden;
+  box-shadow: var(--md-sys-elevation-0);
+}
+
+.md-table__container {
+  overflow-x: auto;
+  border-radius: var(--md-sys-shape-corner-medium);
+  background-color: transparent;
+}
+
+.md-table thead {
+  background-color: var(--md-sys-color-surface-container-low);
+}
+
+.md-table th {
+  @extend .md-typescale-title-small;
+  text-align: left;
+  padding: var(--md-sys-spacing-2) var(--md-sys-spacing-3);
+  color: var(--md-sys-color-on-surface-variant);
+  font-weight: 500;
+  border-bottom: 1px solid var(--md-sys-color-outline-variant);
+  white-space: nowrap;
+}
+
+.md-table td {
+  @extend .md-typescale-body-medium;
+  padding: var(--md-sys-spacing-2) var(--md-sys-spacing-3);
+  color: var(--md-sys-color-on-surface);
+  border-bottom: 1px solid var(--md-sys-color-outline-variant);
+}
+
+.md-table tbody tr {
+  background-color: transparent;
+  transition: background-color 200ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  &:hover {
+    background-color: rgba(0, 0, 0, 0.02);
+  }
+
+  &:last-child td {
+    border-bottom: none;
+  }
+}
+
+// Table variants
+.md-table--dense {
+  th, td {
+    padding: var(--md-sys-spacing-2) var(--md-sys-spacing-3);
+  }
+}
+
+.md-table--striped {
+  tbody tr:nth-child(even) {
+    background-color: var(--md-sys-color-surface-container-low);
+  }
+}
+
+// Table cell alignment
+.md-table__cell--numeric {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.md-table__cell--center {
+  text-align: center;
+}
+
+// Table actions
+.md-table__actions {
+  display: flex;
+  gap: var(--md-sys-gap-sm);
+  justify-content: flex-end;
+}

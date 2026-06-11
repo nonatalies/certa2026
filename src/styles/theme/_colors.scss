@@ -1,0 +1,202 @@
+// Material Design 3 - Rose & Red Theme
+// Based on Material You color system
+
+// Primary (Rose)
+$md-primary-0: #000000;
+$md-primary-10: #31001D;
+$md-primary-20: #50002E;
+$md-primary-30: #6F0045;
+$md-primary-40: #8E165D;
+$md-primary-50: #AD3074;
+$md-primary-60: #CD4A8D;
+$md-primary-70: #ED65A6;
+$md-primary-80: #FFB0CC;
+$md-primary-90: #FFD9E5;
+$md-primary-95: #FFECF1;
+$md-primary-99: #FFFBFF;
+$md-primary-100: #FFFFFF;
+
+// Secondary (Red)
+$md-secondary-0: #000000;
+$md-secondary-10: #2C0000;
+$md-secondary-20: #4A0000;
+$md-secondary-30: #690000;
+$md-secondary-40: #891C1C;
+$md-secondary-50: #A93636;
+$md-secondary-60: #C94F4F;
+$md-secondary-70: #E96969;
+$md-secondary-80: #FF9B9B;
+$md-secondary-90: #FFCFCF;
+$md-secondary-95: #FFE7E7;
+$md-secondary-99: #FFFBFF;
+$md-secondary-100: #FFFFFF;
+
+// Tertiary (Warm Gray)
+$md-tertiary-0: #000000;
+$md-tertiary-10: #251A00;
+$md-tertiary-20: #3E2E00;
+$md-tertiary-30: #584400;
+$md-tertiary-40: #735B00;
+$md-tertiary-50: #8F7315;
+$md-tertiary-60: #AB8C2E;
+$md-tertiary-70: #C8A647;
+$md-tertiary-80: #E5C160;
+$md-tertiary-90: #FFDF9E;
+$md-tertiary-95: #FFEFD0;
+$md-tertiary-99: #FFFBFF;
+$md-tertiary-100: #FFFFFF;
+
+// Error
+$md-error-0: #000000;
+$md-error-10: #410002;
+$md-error-20: #690005;
+$md-error-30: #93000A;
+$md-error-40: #BA1A1A;
+$md-error-50: #DE3730;
+$md-error-60: #FF5449;
+$md-error-70: #FF897D;
+$md-error-80: #FFB4AB;
+$md-error-90: #FFDAD6;
+$md-error-95: #FFEDEA;
+$md-error-99: #FFFBFF;
+$md-error-100: #FFFFFF;
+
+// Neutral
+$md-neutral-0: #000000;
+$md-neutral-10: #1F1A1D;
+$md-neutral-20: #342F32;
+$md-neutral-30: #4B4548;
+$md-neutral-40: #635C5F;
+$md-neutral-50: #7C7579;
+$md-neutral-60: #968E92;
+$md-neutral-70: #B1A9AC;
+$md-neutral-80: #CDC4C7;
+$md-neutral-90: #E9E0E3;
+$md-neutral-95: #F8EEF1;
+$md-neutral-99: #FFFBFF;
+$md-neutral-100: #FFFFFF;
+
+// Neutral Variant
+$md-neutral-variant-0: #000000;
+$md-neutral-variant-10: #251A20;
+$md-neutral-variant-20: #3B2F35;
+$md-neutral-variant-30: #53454B;
+$md-neutral-variant-40: #6B5C63;
+$md-neutral-variant-50: #85757B;
+$md-neutral-variant-60: #9F8E95;
+$md-neutral-variant-70: #BBA9AF;
+$md-neutral-variant-80: #D7C4CA;
+$md-neutral-variant-90: #F4E0E6;
+$md-neutral-variant-95: #FFEEF4;
+$md-neutral-variant-99: #FFFBFF;
+$md-neutral-variant-100: #FFFFFF;
+
+// Light Theme Tokens
+:root {
+  // Primary
+  --md-sys-color-primary: #{$md-primary-40};
+  --md-sys-color-on-primary: #{$md-primary-100};
+  --md-sys-color-primary-container: #{$md-primary-90};
+  --md-sys-color-on-primary-container: #{$md-primary-10};
+
+  // Secondary
+  --md-sys-color-secondary: #{$md-secondary-40};
+  --md-sys-color-on-secondary: #{$md-secondary-100};
+  --md-sys-color-secondary-container: #{$md-secondary-90};
+  --md-sys-color-on-secondary-container: #{$md-secondary-10};
+
+  // Tertiary
+  --md-sys-color-tertiary: #{$md-tertiary-40};
+  --md-sys-color-on-tertiary: #{$md-tertiary-100};
+  --md-sys-color-tertiary-container: #{$md-tertiary-90};
+  --md-sys-color-on-tertiary-container: #{$md-tertiary-10};
+
+  // Error
+  --md-sys-color-error: #{$md-error-40};
+  --md-sys-color-on-error: #{$md-error-100};
+  --md-sys-color-error-container: #{$md-error-90};
+  --md-sys-color-on-error-container: #{$md-error-10};
+
+  // Background
+  --md-sys-color-background: #{$md-neutral-99};
+  --md-sys-color-on-background: #{$md-neutral-10};
+
+  // Surface
+  --md-sys-color-surface: #{$md-neutral-99};
+  --md-sys-color-on-surface: #{$md-neutral-10};
+  --md-sys-color-surface-variant: #{$md-neutral-variant-90};
+  --md-sys-color-on-surface-variant: #{$md-neutral-variant-30};
+
+  // Surface Containers
+  --md-sys-color-surface-container-lowest: #{$md-neutral-100};
+  --md-sys-color-surface-container-low: #{$md-neutral-95};
+  --md-sys-color-surface-container: #{$md-neutral-95};
+  --md-sys-color-surface-container-high: #{$md-neutral-90};
+  --md-sys-color-surface-container-highest: #{$md-neutral-90};
+
+  // Outline
+  --md-sys-color-outline: #{$md-neutral-variant-50};
+  --md-sys-color-outline-variant: #{$md-neutral-variant-80};
+
+  // Inverse
+  --md-sys-color-inverse-surface: #{$md-neutral-20};
+  --md-sys-color-inverse-on-surface: #{$md-neutral-95};
+  --md-sys-color-inverse-primary: #{$md-primary-80};
+
+  // Shadow & Scrim
+  --md-sys-color-shadow: #{$md-neutral-0};
+  --md-sys-color-scrim: #{$md-neutral-0};
+}
+
+// Dark Theme (optional, add data-theme="dark" to root)
+[data-theme="dark"] {
+  // Primary
+  --md-sys-color-primary: #{$md-primary-80};
+  --md-sys-color-on-primary: #{$md-primary-20};
+  --md-sys-color-primary-container: #{$md-primary-30};
+  --md-sys-color-on-primary-container: #{$md-primary-90};
+
+  // Secondary
+  --md-sys-color-secondary: #{$md-secondary-80};
+  --md-sys-color-on-secondary: #{$md-secondary-20};
+  --md-sys-color-secondary-container: #{$md-secondary-30};
+  --md-sys-color-on-secondary-container: #{$md-secondary-90};
+
+  // Tertiary
+  --md-sys-color-tertiary: #{$md-tertiary-80};
+  --md-sys-color-on-tertiary: #{$md-tertiary-20};
+  --md-sys-color-tertiary-container: #{$md-tertiary-30};
+  --md-sys-color-on-tertiary-container: #{$md-tertiary-90};
+
+  // Error
+  --md-sys-color-error: #{$md-error-80};
+  --md-sys-color-on-error: #{$md-error-20};
+  --md-sys-color-error-container: #{$md-error-30};
+  --md-sys-color-on-error-container: #{$md-error-90};
+
+  // Background
+  --md-sys-color-background: #{$md-neutral-10};
+  --md-sys-color-on-background: #{$md-neutral-90};
+
+  // Surface
+  --md-sys-color-surface: #{$md-neutral-10};
+  --md-sys-color-on-surface: #{$md-neutral-90};
+  --md-sys-color-surface-variant: #{$md-neutral-variant-30};
+  --md-sys-color-on-surface-variant: #{$md-neutral-variant-80};
+
+  // Surface Containers
+  --md-sys-color-surface-container-lowest: #{$md-neutral-0};
+  --md-sys-color-surface-container-low: #{$md-neutral-10};
+  --md-sys-color-surface-container: #{$md-neutral-20};
+  --md-sys-color-surface-container-high: #{$md-neutral-20};
+  --md-sys-color-surface-container-highest: #{$md-neutral-30};
+
+  // Outline
+  --md-sys-color-outline: #{$md-neutral-variant-60};
+  --md-sys-color-outline-variant: #{$md-neutral-variant-30};
+
+  // Inverse
+  --md-sys-color-inverse-surface: #{$md-neutral-90};
+  --md-sys-color-inverse-on-surface: #{$md-neutral-20};
+  --md-sys-color-inverse-primary: #{$md-primary-40};
+}

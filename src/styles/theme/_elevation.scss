@@ -1,0 +1,51 @@
+// Material Design 3 Elevation System
+
+:root {
+  // Elevation Levels (Box Shadows)
+  --md-sys-elevation-0: none;
+
+  --md-sys-elevation-1:
+    0px 2px 4px 0px rgba(0, 0, 0, 0.1),
+    0px 1px 6px 0px rgba(0, 0, 0, 0.08);
+
+  --md-sys-elevation-2:
+    0px 4px 8px 0px rgba(0, 0, 0, 0.12),
+    0px 2px 12px 0px rgba(0, 0, 0, 0.08);
+
+  --md-sys-elevation-3:
+    0px 6px 16px 0px rgba(0, 0, 0, 0.14),
+    0px 3px 18px 0px rgba(0, 0, 0, 0.1);
+
+  --md-sys-elevation-4:
+    0px 6px 10px 4px rgba(0, 0, 0, 0.15),
+    0px 2px 3px 0px rgba(0, 0, 0, 0.3);
+
+  --md-sys-elevation-5:
+    0px 8px 12px 6px rgba(0, 0, 0, 0.15),
+    0px 4px 4px 0px rgba(0, 0, 0, 0.3);
+}
+
+// Elevation Utility Classes
+.md-elevation-0 {
+  box-shadow: var(--md-sys-elevation-0);
+}
+
+.md-elevation-1 {
+  box-shadow: var(--md-sys-elevation-1);
+}
+
+.md-elevation-2 {
+  box-shadow: var(--md-sys-elevation-2);
+}
+
+.md-elevation-3 {
+  box-shadow: var(--md-sys-elevation-3);
+}
+
+.md-elevation-4 {
+  box-shadow: var(--md-sys-elevation-4);
+}
+
+.md-elevation-5 {
+  box-shadow: var(--md-sys-elevation-5);
+}
